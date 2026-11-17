@@ -1,0 +1,13 @@
+//  Plan for development
+
+// A to-do list to track all of my responsibilites and stuff
+// Features:
+// 1. Be able to input tasks and check them off or edit/delete them as needed -- Inputs/Edits
+// 2. Be able to refresh easily for the start of a new day -- Refresh
+// 3. Possibly hold multiple lists for different occasions or timeframes -- Lists
+// 4. Be able to run easily from my computer for convienience -- idk
+// That's it for now lol
+
+// Specifics
+// Inputs and Edits:
+// 1. For the inputs, I want to have methods that allow me to create lists and add them to some kind of dashboard
